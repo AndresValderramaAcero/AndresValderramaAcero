@@ -39,8 +39,9 @@ Production data and software solutions developed to automate hospital operations
 
 ### Experience & Education
 
+* **Data Science Engineering** — *Instituto Tecnológico Metropolitano (ITM)* *(2026 – Currently)*
+* **Technology in Software Development** — *Instituto Tecnológico Metropolitano (ITM)* *(2021 – 2025)*
 * **Software Developer & Data Analyst** — *Hospital Infantil Santa Ana* *(Feb 2025 – Aug 2025)*
-* **B.S. / Technology in Software Development** — *Instituto Tecnológico Metropolitano (ITM)* *(2021 – Present)*
 * **Data Analytics Bootcamp** — *Ministerio TIC* *(Nov 2024 – Dec 2024)*
 * **PostgreSQL Databases Certification** — *Alcaldía de Medellín – Sapiencia* *(2023)*
 * **Programs & Hackathons:** Graduate of *EstudIA* *(Alcaldía de Medellín, Forte Global & GitLab)* and participant at the *Google AI Hackathon* *(Universidad EAFIT)*.
